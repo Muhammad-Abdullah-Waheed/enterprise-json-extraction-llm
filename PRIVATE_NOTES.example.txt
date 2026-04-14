@@ -1,0 +1,7 @@
+# Copy this file to PRIVATE_NOTES.txt (gitignored) and use it for local-only notes.
+# PRIVATE_NOTES.txt is listed in .gitignore and must not be pushed to GitHub.
+
+Examples:
+- Your ngrok URL while testing
+- API keys you do not want in shell history
+- Interview prep bullets about this repo

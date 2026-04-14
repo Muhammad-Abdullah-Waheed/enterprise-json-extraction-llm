@@ -1,0 +1,43 @@
+# Environment and secrets (never commit)
+.env
+.env.local
+*.pem
+
+# Local-only notes (copy PRIVATE_NOTES.example.txt → PRIVATE_NOTES.txt)
+PRIVATE_NOTES.txt
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# Generated / runtime data (recreate with scripts in repo)
+chroma_db/
+orders.db
+
+# Large ML artifacts (keep on Drive / Hugging Face; see README)
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# DeepEval / caches
+.deepeval/
